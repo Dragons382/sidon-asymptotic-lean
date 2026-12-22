@@ -1,0 +1,7 @@
+Author-reported local execution (not an independent CI run):
+== checkout pinned commit
+== checking Sidon30.lean (limit 300 s, -M 6144)
+'E30.erdos_30_variants_singer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E30.erdos_30_variants_isEquivalent_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GREEN: h(N) ~ √N checked by Lean (7s).
+total time: 7s
